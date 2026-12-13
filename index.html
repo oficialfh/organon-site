@@ -46,7 +46,7 @@ h2{font-size:clamp(30px,3.5vw,48px);line-height:1.12;letter-spacing:-.025em;marg
 .cards div{position:relative;padding:30px 18px 20px}.cards svg{position:absolute;top:-22px;left:16px;width:44px;height:44px;padding:9px;background:#0e1829;border:1px solid var(--line);border-radius:12px;color:#dff0ff}
 .cards h3{font-size:16px;line-height:1.3;margin-bottom:14px}.cards p{font-size:12px;color:var(--muted)}
 .cta{position:relative;overflow:hidden;background:#050a14}
-.cta .photo{inset:0 0 0 38%;background-image:url(assets/ponte.webp);-webkit-mask-image:linear-gradient(90deg,transparent,#000 30%);mask-image:linear-gradient(90deg,transparent,#000 30%)}
+.cta .photo{inset:0 0 0 38%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 30%);mask-image:linear-gradient(90deg,transparent,#000 30%)}
 .cta .wrap{position:relative;display:flex;align-items:center;justify-content:space-between;gap:30px;min-height:330px;padding-block:44px;flex-wrap:wrap}
 .lock{display:flex;align-items:center;gap:26px}.lock>img{width:170px;filter:drop-shadow(0 0 30px rgba(10,132,255,.45))}.lock div img{width:280px}
 .lock em{display:block;font-style:normal;font-weight:700;font-size:11px;letter-spacing:.21em;text-transform:uppercase;margin-top:8px}.lock p{font-size:22px;letter-spacing:.06em;margin-top:14px}.lock p span{color:var(--cyan);font-weight:700}
@@ -58,7 +58,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:2
 .up{display:grid;place-items:center;width:40px;height:40px;border:1px solid var(--line);border-radius:50%}
 @media(max-width:1100px){.hero .pano{margin-top:0}.reach ul{grid-template-columns:1fr}header nav{display:none;position:absolute;top:88px;left:0;right:0;flex-direction:column;gap:14px;padding:22px;background:#060b14}header nav.open{display:flex}#menu{display:block}header .pill{display:none}
 .cards{grid-template-columns:repeat(3,1fr)}
-.cta .photo,.about .photo{position:relative;inset:auto;display:block;width:100%;aspect-ratio:16/9;-webkit-mask-image:none;mask-image:none;clip-path:none}.cta .photo{aspect-ratio:2.6}
+.cta .photo,.about .photo{position:relative;inset:auto;display:block;width:100%;aspect-ratio:16/9;-webkit-mask-image:none;mask-image:none;clip-path:none}.cta .photo{aspect-ratio:4/3}
 .about .wrap{flex-direction:column;align-items:flex-start;min-height:0}.stats{display:flex;flex-wrap:wrap;border:0;padding:0}}
 @media(max-width:700px){.logo>img{height:46px}.logo i{height:38px}.logo span img{width:142px}.logo em{font-size:6.3px}
 .pillars ul{grid-template-columns:1fr 1fr;gap:22px 0}.pillars li{border:0;font-size:13px}.pillars li:last-child{grid-column:1/-1}
@@ -71,8 +71,29 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:2
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(4,9,19,.95) 0,rgba(5,14,32,.82) 28%,rgba(8,40,90,.28) 48%,transparent 62%)}
 .hero .wrap{width:100%;padding-block:56px}.copy{max-width:540px;text-shadow:0 2px 16px rgba(0,0,0,.8)}.hero h1{font-size:clamp(38px,4.3vw,64px)}.copy .btn{text-shadow:none}
 @media(max-width:800px){.hero{display:block;min-height:0}.hero .wrap{padding-block:40px 260px}.hero .pano{top:auto;bottom:0;width:100%;height:380px;object-position:30% center;-webkit-mask-image:linear-gradient(transparent,#000 42%);mask-image:linear-gradient(transparent,#000 42%)}.hero::after{background:linear-gradient(rgba(4,9,19,.6),transparent 70%)}}
+.about .photo{top:0;bottom:0;left:38%;right:15%;background:url(assets/museu.webp) center/cover;filter:none;clip-path:none;-webkit-mask-image:linear-gradient(90deg,transparent,#000 18%,#000 86%,transparent);mask-image:linear-gradient(90deg,transparent,#000 18%,#000 86%,transparent)}
+.about .badge{position:absolute;left:17%;bottom:22px;width:118px;filter:drop-shadow(0 8px 16px #000)}
+@media(max-width:1100px){.about .photo{width:100%;aspect-ratio:4/3;max-height:460px;-webkit-mask-image:none;mask-image:none}.about .badge{left:18px;width:90px}}
+.about .photo{left:24%;right:12%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 42%,#000 84%,transparent);mask-image:linear-gradient(90deg,transparent,#000 42%,#000 84%,transparent)}
+.about .txt{text-shadow:0 2px 14px #000}
+.cta .photo{left:40%;right:22%;background:url(assets/casarao.webp) center 40%/cover;-webkit-mask-image:linear-gradient(90deg,transparent,#000 24%,#000 76%,transparent);mask-image:linear-gradient(90deg,transparent,#000 24%,#000 76%,transparent)}
+.cta .wrap{min-height:400px}.ask{background:none}
+@media(max-width:1100px){.about .photo,.cta .photo{width:100%;left:auto;right:auto;-webkit-mask-image:none;mask-image:none}.cta .photo{aspect-ratio:4/3;max-height:420px}}
+@media(min-width:1101px){.about .photo{background-size:auto 100%;background-position:right center;-webkit-mask-image:linear-gradient(90deg,transparent 30%,#000 52%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent 30%,#000 52%,#000 92%,transparent)}
+.shead{grid-template-columns:1.2fr .8fr}.shead h2{font-size:clamp(30px,3.2vw,46px)}}
+.about::after,.cta .photo::after{content:"";position:absolute;pointer-events:none}
+.cta .photo::after{inset:0;background:linear-gradient(#050a14,transparent 38%,transparent 58%,#050a14),linear-gradient(rgba(5,14,32,.22),rgba(5,14,32,.22))}
+@media(min-width:1101px){.about::after{display:none}
+.about .photo{left:40%;right:13%;background-size:cover;background-position:center 45%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 34%,#000 70%,transparent);mask-image:linear-gradient(90deg,transparent,#000 34%,#000 70%,transparent)}
+.cta .photo{left:29%;right:13%;-webkit-mask-image:linear-gradient(90deg,transparent 2%,#000 46%,#000 56%,transparent 98%);mask-image:linear-gradient(90deg,transparent 2%,#000 46%,#000 56%,transparent 98%)}}
+@media(max-width:1100px){.cta .photo{position:relative}}
+header .wrap{height:100px}html{scroll-padding-top:100px}
+header .brand{width:360px;height:auto}
+.lock{flex-direction:column;align-items:flex-start;gap:16px;width:520px;max-width:100%}.lock>.brand{width:min(520px,100%);height:auto;filter:drop-shadow(0 0 24px rgba(4,9,18,.9))}.lock p{margin:0}
+@media(max-width:1100px){header nav{top:100px}.lock{align-items:center;width:100%}}
+@media(max-width:600px){header .brand{width:272px}header .wrap{height:88px}header nav{top:88px}}
 </style></head><body>
-<header><div class="wrap"><a href="#inicio" aria-label="ORGANON, início"><span class="logo"><img src="assets/organon-simbolo.webp" alt=""><i></i><span><img src="assets/organon-wordmark.webp" alt="ORGANON"><em>Estratégia &amp; Transformação</em></span></span></a>
+<header><div class="wrap"><a href="#inicio" aria-label="ORGANON, início"><img class="brand" src="assets/organon-logo.webp" width="1500" height="345" alt="ORGANON, Estratégia &amp; Transformação"></a>
 <nav id="nav" aria-label="Principal"><a class="on" href="#inicio">Home</a><a href="#solucoes">Soluções</a><a href="#sobre">Sobre</a><a href="#atuacao">Atuação</a><a href="#contato">Contato</a></nav>
 <a class="pill" href="https://wa.me/5541995336817" target="_blank" rel="noopener">Fale Conosco →</a><button id="menu" aria-label="Abrir menu" aria-expanded="false">☰</button></div></header>
 <main>
@@ -81,9 +102,9 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:2
 <p class="lead">Reestruturamos marcas, fortalecemos negócios e conectamos sua empresa ao próximo nível, no Brasil e no exterior.</p>
 <a class="pill btn" href="#solucoes">Conheça nossas soluções →</a></div></div><img class="pano" src="assets/panorama.webp" width="2600" height="1123" alt="Estufa iluminada, ponte estaiada e edifícios ao anoitecer"></div>
 <div class="pillars"><ul class="wrap"><li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 28V20h4v8M14 28V16h4v12M23 28V12h4v16M4 16l9-8 5 4 9-8M21 4h6v6"/></svg><span>Estratégia<br>de Negócios</span></li><li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 5h16l5 8-13 15L3 13zM3 13h26M11 13l5 15 5-15-5-8z"/></svg><span>Branding<br>de Alto Nível</span></li><li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 13v6h5l13 7V6L9 13zM9 19l2 8h4l-2-7M26 11l3-2M26 16h4M26 21l3 2"/></svg><span>Comunicação<br>Estratégica</span></li><li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 7h20v15H6zM2 26h28M11 18v-4M16 18v-7M21 18v-5"/></svg><span>Marketing Digital<br>Performance</span></li><li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M13 21l-3-3C13 9 19 4 28 4c0 9-5 15-14 18zM10 18H4l5-7h6M14 22v6l7-5v-6M7 23l-3 5 5-3"/></svg><span>Crescimento<br>Sustentável</span></li></ul></div>
-<section class="about" id="sobre"><div class="photo" role="img" aria-label="Símbolo ORGANON"></div><div class="wrap"><div class="txt">
+<section class="about" id="sobre"><div class="photo" role="img" aria-label="Museu Oscar Niemeyer, em Curitiba"></div><div class="wrap"><div class="txt">
 <div class="tag">Quem somos</div><h2>Uma agência<br>com <span>propósito.</span></h2>
-<p>Somos a ORGANON, uma agência de marketing digital especializada em estratégia, branding e transformação de negócios. Com base em Curitiba, atendemos empresas de todo o Brasil e do exterior, ajudando cada uma a se posicionarem com autoridade, se comunicarem melhor e crescerem de forma sustentável.</p>
+<p>Somos a ORGANON, uma agência de marketing digital especializada em estratégia, branding e transformação de negócios. Com base em Curitiba, atendemos empresas de todo o Brasil e do exterior, ajudando cada uma a se posicionar com autoridade, comunicar-se melhor e crescer de forma sustentável.</p>
 <a class="pill" href="https://wa.me/5541995336817" target="_blank" rel="noopener">Saiba mais sobre a ORGANON →</a></div>
 <ul class="stats"><li><b>01</b><span>Diagnóstico</span></li><li><b>02</b><span>Estrutura</span></li><li><b>03</b><span>Evolução</span></li></ul></div></section>
 <section class="reach" id="atuacao"><div class="wrap"><div class="tag">Onde atuamos</div><h2>De Curitiba para <span style="color:var(--cyan)">o Brasil e o mundo.</span></h2><ul>
@@ -92,8 +113,8 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:2
 <li><h3>Internacional</h3><p>Atendimento remoto para marcas no exterior e empresas brasileiras em expansão.</p></li></ul></div></section>
 <section class="services" id="solucoes"><div class="wrap"><div class="shead"><div><div class="tag">Nossas soluções</div><h2>Estratégia completa<br>para uma marca <span>mais forte.</span></h2></div>
 <div><p>Do planejamento à performance, oferecemos soluções integradas para reestruturar sua comunicação, construir autoridade e impulsionar resultados.</p><a class="more" href="#contato">Converse sobre as soluções →</a></div></div><div class="cards"><article><img src="assets/c1.webp" alt="" loading="lazy"><div><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 28V20h4v8M14 28V16h4v12M23 28V12h4v16M4 16l9-8 5 4 9-8M21 4h6v6"/></svg><h3>Diagnóstico<br>Estratégico</h3><p>Entenda. Planeje. Evolua.</p></div></article><article><img src="assets/c2.webp" alt="" loading="lazy"><div><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 26l4-12 12-9 5 5-9 12zM10 14l8 8M6 26l9-9"/></svg><h3>Reestruturação<br>de Marca</h3><p>Reposicione. Fortaleça.</p></div></article><article><img src="assets/c3.webp" alt="" loading="lazy"><div><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 7h20v15H6zM2 26h28M11 18v-4M16 18v-7M21 18v-5"/></svg><h3>Canais<br>Digitais</h3><p>Conecte. Engaje. Conquiste.</p></div></article><article><img src="assets/c4.webp" alt="" loading="lazy"><div><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M13 21l-3-3C13 9 19 4 28 4c0 9-5 15-14 18zM10 18H4l5-7h6M14 22v6l7-5v-6M7 23l-3 5 5-3"/></svg><h3>Performance<br>e Growth</h3><p>Cresça com inteligência.</p></div></article><article><img src="assets/c5.webp" alt="" loading="lazy"><div><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 13v6h5l13 7V6L9 13zM9 19l2 8h4l-2-7M26 11l3-2M26 16h4M26 21l3 2"/></svg><h3>Comunicação<br>Integrada</h3><p>Fale com impacto.</p></div></article></div></div></section>
-<section class="cta" id="contato"><div class="photo" role="img" aria-label="Ponte estaiada e edifícios iluminados à noite"></div><div class="wrap">
-<div class="lock"><img src="assets/organon-simbolo.webp" alt="Símbolo ORGANON"><div><img src="assets/organon-wordmark.webp" alt="ORGANON"><em>Estratégia &amp; Transformação</em><p>Estrutura para <span>evoluir.</span></p></div></div>
+<section class="cta" id="contato"><div class="photo" role="img" aria-label="Casarão histórico iluminado ao anoitecer"></div><div class="wrap">
+<div class="lock"><img class="brand" src="assets/organon-logo.webp" width="1500" height="345" alt="ORGANON, Estratégia &amp; Transformação"><p>Estrutura para <span>evoluir.</span></p></div>
 <div class="ask">Vamos construir juntos<br>o próximo capítulo <span>da sua marca?</span><br><a class="pill btn" href="https://wa.me/5541995336817" target="_blank" rel="noopener">Fale com a ORGANON →</a></div></div></section>
 </main>
 <footer><div class="wrap"><div class="soc"><a href="https://www.instagram.com/organonagency/" target="_blank" rel="noopener" aria-label="Instagram @organonagency"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 4h14a5 5 0 0 1 5 5v14a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9a5 5 0 0 1 5-5zM16 10a6 6 0 1 0 0 12 6 6 0 0 0 0-12zM23 9h.1"/></svg></a><a href="https://wa.me/5541995336817" target="_blank" rel="noopener" aria-label="WhatsApp (41) 99533-6817"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 27l2-6a11 11 0 1 1 4 4zM12 11c0 5 4 9 9 9l1-3-3-1-1 1c-2-1-3-2-4-4l1-1-1-3z"/></svg></a></div>
